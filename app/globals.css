@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --canvas: 210 20% 98%; --surface: 0 0% 100%; --ink: 222 47% 11%; --muted: 215 16% 47%; --line: 214 20% 90%; --accent: 212 80% 42%; }
+.dark { --canvas: 222 47% 7%; --surface: 222 42% 11%; --ink: 210 40% 96%; --muted: 215 20% 65%; --line: 217 24% 21%; --accent: 199 89% 56%; }
+* { border-color: hsl(var(--line)); }
+body { min-height: 100vh; background: hsl(var(--canvas)); color: hsl(var(--ink)); font-feature-settings: "tnum" 1, "ss01" 1; }
+button, input { font: inherit; }
